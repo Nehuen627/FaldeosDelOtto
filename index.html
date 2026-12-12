@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faldeos el Otto — San Carlos de Bariloche, Patagonia</title>
+  <meta name="description" content="Bungalows y departamento superior totalmente equipados en los Kilómetros de Bariloche, cerca del Teleférico Cerro Otto. Vista panorámica al Lago Nahuel Huapi y atención personalizada." />
+
+  <!-- Google Fonts: Fraunces (Editorial Serif) & DM Sans (Clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crema: '#F5EFE1',
+            'crema-oscuro': '#ECE3CE',
+            'crema-claro': '#FAF6EC',
+            pino: '#283E33',
+            'pino-oscuro': '#1F3128',
+            terracota: '#D1744F',
+            'terracota-hover': '#B85F3D',
+            dorado: '#DEB24D',
+            lago: '#4F8EB5',
+            carbon: '#1C2B23',
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['DM Sans', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            editorial: '0 20px 50px -24px rgba(28, 43, 35, 0.22)',
+            card: '0 10px 30px -18px rgba(40, 62, 51, 0.18)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      background-color: #F5EFE1;
+      color: #1C2B23;
+      font-family: 'DM Sans', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Fraunces', Georgia, serif;
+      font-variation-settings: "SOFT" 50, "WONK" 0;
+    }
+
+    /* Sutil patrón topográfico patagónico para bloques en verde pino */
+    .topo-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='320' height='320' viewBox='0 0 320 320' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F5EFE1' stroke-opacity='0.06' stroke-width='1.2'%3E%3Cpath d='M-20 80 C 40 40, 110 120, 180 70 C 240 30, 290 95, 340 60'/%3E%3Cpath d='M-20 140 C 50 95, 130 175, 200 125 C 260 85, 300 155, 340 120'/%3E%3Cpath d='M-20 205 C 60 160, 135 235, 215 185 C 275 150, 305 215, 340 185'/%3E%3Cpath d='M-20 270 C 45 230, 125 295, 205 250 C 265 215, 305 275, 340 245'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Animaciones suaves de aparición */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Enfoque accesible */
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid #D1744F;
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body class="bg-crema text-carbon selection:bg-terracota selection:text-crema">
+
+  <!-- Barra discreta de versión demo -->
+  <div class="bg-carbon text-crema/90 text-xs py-2 px-4 border-b border-crema/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center sm:justify-between gap-2">
+      <div class="font-medium tracking-wide">
+        <span>Versión Demo — Prototipo creado por Nehuen</span>
+      </div>
+      <span class="hidden sm:inline text-crema/60">San Carlos de Bariloche · Zona de los Kilómetros</span>
+    </div>
+  </div>
+
+  <!-- 1. HEADER FLOTANTE / LIMPIO -->
+  <header class="sticky top-0 z-40 bg-crema/95 backdrop-blur-md border-b border-pino/15 transition-shadow duration-300" id="site-header">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+
+        <!-- Izquierda: Logo circular + Nombre -->
+        <a href="#inicio" class="flex items-center gap-3 group shrink-0">
+          <div class="w-12 h-12 rounded-full overflow-hidden ring-2 ring-pino/20 group-hover:ring-terracota transition-all duration-300 bg-pino shrink-0 shadow-sm">
+            <img
+              src="883558647_18078310814573873_3960850232385248703_n.jpg"
+              onerror="this.onerror=null; this.src='logo.jpg';"
+              alt="Logo Faldeos el Otto"
+              class="w-full h-full object-cover scale-[1.08]"
+            />
+          </div>
+          <div class="leading-tight">
+            <span class="block font-editorial font-semibold text-lg sm:text-xl text-pino tracking-tight group-hover:text-terracota transition-colors">
+              Faldeos el Otto
+            </span>
+            <span class="block text-[11px] uppercase tracking-[0.16em] text-pino/65 font-medium">
+              Bariloche · Patagonia
+            </span>
+          </div>
+        </a>
+
+        <!-- Centro: Navegación desktop -->
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-8 text-sm font-medium text-carbon/85">
+          <a href="#alojamientos" class="hover:text-terracota transition-colors py-1">Alojamientos</a>
+          <a href="#el-lugar" class="hover:text-terracota transition-colors py-1">El Lugar</a>
+          <a href="#resenas" class="hover:text-terracota transition-colors py-1">Reseñas</a>
+          <a href="#ubicacion" class="hover:text-terracota transition-colors py-1">Ubicación</a>
+        </nav>
+
+        <!-- Derecha: Botón píldora Terracota + menú mobile -->
+        <div class="flex items-center gap-2.5">
+          <button
+            type="button"
+            onclick="abrirDemoWhatsApp()"
+            class="inline-flex items-center gap-2 bg-terracota hover:bg-terracota-hover text-crema font-semibold text-sm px-5 py-2.5 rounded-full shadow-sm hover:shadow-md transition-all duration-200 active:scale-[0.98]"
+          >
+            <i data-lucide="calendar-check" class="w-4 h-4"></i>
+            <span class="hidden xs:inline sm:inline">Consultar fechas</span>
+            <span class="sm:hidden">Consultar</span>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-pino/20 text-pino hover:bg-pino/5 transition-colors"
+          >
+            <i data-lucide="menu" class="w-5 h-5" id="menu-icon-open"></i>
+            <i data-lucide="x" class="w-5 h-5 hidden" id="menu-icon-close"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú desplegable mobile -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-pino/15 bg-crema px-4 pt-3 pb-5 space-y-1">
+      <a href="#alojamientos" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-medium text-carbon hover:bg-pino/5 hover:text-terracota transition-colors">Alojamientos</a>
+      <a href="#el-lugar" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-medium text-carbon hover:bg-pino/5 hover:text-terracota transition-colors">El Lugar</a>
+      <a href="#resenas" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-medium text-carbon hover:bg-pino/5 hover:text-terracota transition-colors">Reseñas</a>
+      <a href="#ubicacion" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-medium text-carbon hover:bg-pino/5 hover:text-terracota transition-colors">Ubicación</a>
+      <div class="pt-2 px-1">
+        <button
+          type="button"
+          onclick="abrirDemoWhatsApp()"
+          class="w-full inline-flex items-center justify-center gap-2 bg-terracota hover:bg-terracota-hover text-crema font-semibold text-sm px-5 py-3 rounded-full transition-colors"
+        >
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          Consultar fechas por WhatsApp
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- 2. SPLIT HERO (2 COLUMNAS DESKTOP, APILADO MOBILE) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 sm:pt-10 sm:pb-16 lg:pb-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-stretch">
+
+        <!-- Columna izquierda: Bloque Verde Pino -->
+        <div class="lg:col-span-6 bg-pino topo-pattern text-crema rounded-3xl p-7 sm:p-10 lg:p-12 flex flex-col justify-between relative overflow-hidden border border-pino/20 shadow-editorial">
+          <!-- Detalle editorial superior -->
+          <div class="relative z-10">
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 pb-5 mb-7 border-b border-crema/15 text-xs sm:text-sm">
+              <div class="flex items-center gap-0.5 text-dorado text-sm leading-none" aria-hidden="true">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span class="opacity-45">★</span>
+              </div>
+              <span class="font-semibold text-crema">4.4 en Google</span>
+              <span class="text-crema/35" aria-hidden="true">·</span>
+              <span class="text-crema/75">116 reseñas reales</span>
+            </div>
+
+            <h1 class="font-editorial text-4xl sm:text-5xl xl:text-[3.4rem] font-medium leading-[1.08] tracking-tight text-crema mb-6">
+              Despertá con vista al <span class="italic text-dorado font-normal">lago</span> y la montaña.
+            </h1>
+
+            <p class="text-crema/85 text-base sm:text-lg leading-relaxed max-w-xl mb-9">
+              Bungalows y departamento superior totalmente equipados en los Kilómetros de Bariloche. Limpieza impecable, tranquilidad y la atención personalizada de Sabrina.
+            </p>
+
+            <!-- Botones CTA -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <button
+                type="button"
+                onclick="abrirDemoWhatsApp()"
+                class="inline-flex items-center justify-center gap-2.5 bg-terracota hover:bg-terracota-hover text-crema font-semibold text-base px-7 py-3.5 rounded-full shadow-md hover:shadow-lg transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0"
+              >
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                Consultar por WhatsApp
+              </button>
+
+              <a
+                href="#galeria"
+                class="inline-flex items-center justify-center gap-2 border border-crema/45 hover:border-crema hover:bg-crema/10 text-crema font-medium text-base px-7 py-3.5 rounded-full transition-all duration-200"
+              >
+                <i data-lucide="images" class="w-4 h-4"></i>
+                Ver fotos
+              </a>
+            </div>
+          </div>
+
+          <!-- Pie editorial del bloque Hero -->
+          <div class="relative z-10 mt-10 pt-6 border-t border-crema/15 flex flex-wrap items-center justify-between gap-4 text-xs text-crema/70">
+            <div class="flex items-center gap-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-dorado shrink-0"></i>
+              <span>Zona de los Kilómetros · Cerca del Teleférico Cerro Otto</span>
+            </div>
+            <span class="uppercase tracking-[0.16em] text-crema/50 font-medium">Atendido por sus dueños</span>
+          </div>
+        </div>
+
+        <!-- Columna derecha: Foto panorámica de alto impacto -->
+        <div class="lg:col-span-6 rounded-3xl overflow-hidden border border-pino/15 shadow-editorial flex flex-col bg-crema-claro group">
+          <div class="relative flex-1 min-h-[340px] sm:min-h-[420px] lg:min-h-[480px] overflow-hidden bg-pino/10">
+            <img
+              src="Captura%20de%20pantalla_20261212_095556.png"
+              alt="Terraza de Faldeos el Otto con vista panorámica al Lago Nahuel Huapi y la cordillera nevada"
+              class="w-full h-full object-cover object-[22%_center] group-hover:scale-[1.03] transition-transform duration-700 ease-out"
+            />
+          </div>
+
+          <!-- Pie editorial sobrio bajo la fotografía -->
+          <div class="px-5 py-4 sm:px-6 sm:py-5 bg-crema-claro border-t border-pino/15 flex items-center justify-between gap-4">
+            <div class="border-l-2 border-lago pl-3.5">
+              <p class="text-xs font-bold uppercase tracking-[0.14em] text-lago mb-0.5">
+                Vista panorámica al Nahuel Huapi
+              </p>
+              <p class="text-sm text-carbon/80 leading-snug">
+                Terrazas soleadas mirando a la cordillera, en un barrio tranquilo de Bariloche.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              onclick="openLightbox(0)"
+              aria-label="Ampliar foto panorámica"
+              class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-pino/20 text-pino hover:bg-pino hover:text-crema transition-colors shrink-0"
+            >
+              <i data-lucide="maximize-2" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. FRANJA DE PUNTOS FUERTES (BENTO DE 4 TARJETAS CON COLORES ALTERNADOS) -->
+    <section id="el-lugar" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+        <div class="max-w-2xl">
+          <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-terracota mb-3">
+            <span class="w-6 h-[1.5px] bg-terracota"></span>
+            La experiencia Faldeos el Otto
+          </span>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.65rem] font-medium text-pino leading-tight">
+            Un refugio pensado para descansar <span class="italic font-normal">de verdad</span> en la Patagonia.
+          </h2>
+        </div>
+        <p class="text-carbon/75 text-base max-w-md leading-relaxed">
+          Piedra, madera, aire de bosque y el trato cercano de quienes cuidan cada detalle desde el primer día.
+        </p>
+      </div>
+
+      <!-- Bento de 4 tarjetas con personalidad y colores alternados -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+        <!-- Tarjeta 1: Verde Pino + acento Azul Lago -->
+        <article class="reveal bg-pino text-crema rounded-3xl p-7 border border-pino/20 flex flex-col justify-between min-h-[250px] hover:-translate-y-1 transition-all duration-300 shadow-card">
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-lago/25 border border-lago/50 text-crema flex items-center justify-center">
+              <i data-lucide="mountain-snow" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-mono tracking-widest text-crema/45">01</span>
+          </div>
+          <div>
+            <h3 class="font-editorial text-xl sm:text-2xl font-medium text-crema mb-2.5 leading-snug">
+              Vista espectacular al lago
+            </h3>
+            <p class="text-crema/80 text-sm sm:text-[15px] leading-relaxed">
+              Panorámicas abiertas hacia el Nahuel Huapi y las luces de Bariloche al atardecer.
+            </p>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2: Crema Arena + acento Dorado -->
+        <article class="reveal bg-crema-oscuro text-carbon rounded-3xl p-7 border border-pino/15 flex flex-col justify-between min-h-[250px] hover:-translate-y-1 transition-all duration-300 shadow-card">
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-dorado/30 border border-dorado/60 text-pino flex items-center justify-center">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-mono tracking-widest text-pino/40">02</span>
+          </div>
+          <div>
+            <h3 class="font-editorial text-xl sm:text-2xl font-medium text-pino mb-2.5 leading-snug">
+              Impecables y completos
+            </h3>
+            <p class="text-carbon/80 text-sm sm:text-[15px] leading-relaxed">
+              Unidades equipadas con todo lo necesario para arrancar tu estadía sin preocupaciones.
+            </p>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3: Crema Luminoso + acento Azul Lago -->
+        <article class="reveal bg-crema-claro text-carbon rounded-3xl p-7 border border-lago/35 flex flex-col justify-between min-h-[250px] hover:-translate-y-1 transition-all duration-300 shadow-card">
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-lago text-crema flex items-center justify-center shadow-sm">
+              <i data-lucide="trees" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-mono tracking-widest text-lago/65">03</span>
+          </div>
+          <div>
+            <h3 class="font-editorial text-xl sm:text-2xl font-medium text-pino mb-2.5 leading-snug">
+              Ideal para familias
+            </h3>
+            <p class="text-carbon/80 text-sm sm:text-[15px] leading-relaxed">
+              Entorno seguro, amplio parque con parrilla y espacio para disfrutar con chicos.
+            </p>
+          </div>
+        </article>
+
+        <!-- Tarjeta 4: Terracota + texto Crema -->
+        <article class="reveal bg-terracota text-crema rounded-3xl p-7 border border-terracota-hover/30 flex flex-col justify-between min-h-[250px] hover:-translate-y-1 transition-all duration-300 shadow-card">
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-crema/20 border border-crema/35 text-crema flex items-center justify-center">
+              <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-mono tracking-widest text-crema/60">04</span>
+          </div>
+          <div>
+            <h3 class="font-editorial text-xl sm:text-2xl font-medium text-crema mb-2.5 leading-snug">
+              Atención de sus dueños
+            </h3>
+            <p class="text-crema/90 text-sm sm:text-[15px] leading-relaxed">
+              Sabrina siempre atenta a cada detalle para que te sientas como en casa.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 4. NUESTRAS UNIDADES Y ESPACIOS (ESTILO MAGAZINE) -->
+    <section id="alojamientos" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+      <div class="border-t border-pino/15 pt-14 sm:pt-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-lago mb-3">
+              <span class="w-6 h-[1.5px] bg-lago"></span>
+              Nuestras unidades
+            </span>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.75rem] font-medium text-pino leading-tight">
+              Espacios cálidos en madera y piedra, listos para tu viaje.
+            </h2>
+          </div>
+          <button
+            type="button"
+            onclick="abrirDemoWhatsApp()"
+            class="self-start md:self-auto inline-flex items-center gap-2 text-sm font-semibold text-terracota hover:text-terracota-hover transition-colors group"
+          >
+            <span>¿No sabés cuál elegir? Consultale a Sabrina</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+          </button>
+        </div>
+
+        <!-- Bloque de 2 cards grandes estilo Magazine -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-7 mb-16">
+
+          <!-- Card 1: Bungalows familiares -->
+          <article class="reveal bg-crema-claro rounded-3xl overflow-hidden border border-pino/15 shadow-card hover:shadow-editorial transition-all duration-300 flex flex-col group">
+            <div class="aspect-[16/10] overflow-hidden bg-pino/10">
+              <img
+                src="Captura%20de%20pantalla_20261212_095521.png"
+                alt="Exterior de los Bungalows familiares en Faldeos el Otto rodeados de jardines con el Cerro Otto detrás"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+              />
+            </div>
+
+            <div class="p-7 sm:p-9 flex flex-col justify-between flex-1">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-[0.16em] text-terracota mb-2">
+                  01 — Familias y grupos
+                </p>
+                <h3 class="font-editorial text-2xl sm:text-3xl font-medium text-pino mb-3">
+                  Bungalows familiares
+                </h3>
+                <p class="text-carbon/80 text-base leading-relaxed mb-6">
+                  Cómodos, cálidos y funcionales, ideales para familias y grupos que buscan tranquilidad y buena relación precio-calidad.
+                </p>
+
+                <!-- Especificaciones editoriales -->
+                <ul class="grid grid-cols-2 gap-y-2.5 gap-x-4 pt-5 mb-7 border-t border-pino/12 text-sm text-carbon/85">
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="utensils" class="w-4 h-4 text-terracota shrink-0"></i>
+                    <span>Cocina equipada</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="flame" class="w-4 h-4 text-terracota shrink-0"></i>
+                    <span>Calefacción</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="trees" class="w-4 h-4 text-terracota shrink-0"></i>
+                    <span>Parque y parrilla</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="car" class="w-4 h-4 text-terracota shrink-0"></i>
+                    <span>Estacionamiento</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="pt-5 border-t border-pino/10 flex items-center justify-between gap-4">
+                <span class="text-xs uppercase tracking-[0.14em] text-pino/60 font-semibold">Reserva directa sin comisiones</span>
+                <button
+                  type="button"
+                  onclick="abrirDemoWhatsApp()"
+                  class="inline-flex items-center gap-2 bg-pino hover:bg-terracota text-crema text-sm font-semibold px-5 py-2.5 rounded-full transition-colors duration-200 shrink-0"
+                >
+                  Consultar
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Departamento Superior -->
+          <article class="reveal bg-crema-claro rounded-3xl overflow-hidden border border-pino/15 shadow-card hover:shadow-editorial transition-all duration-300 flex flex-col group">
+            <div class="aspect-[16/10] overflow-hidden bg-pino/10">
+              <img
+                src="Captura%20de%20pantalla_20261212_095546.png"
+                alt="Dormitorio luminoso del Departamento Superior en Faldeos el Otto con ventanal hacia el Lago Nahuel Huapi"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+              />
+            </div>
+
+            <div class="p-7 sm:p-9 flex flex-col justify-between flex-1">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-[0.16em] text-lago mb-2">
+                  02 — Vista en altura
+                </p>
+                <h3 class="font-editorial text-2xl sm:text-3xl font-medium text-pino mb-3">
+                  Departamento Superior
+                </h3>
+                <p class="text-carbon/80 text-base leading-relaxed mb-6">
+                  Luminoso, completo y con vistas privilegiadas al lago desde la altura. Despertá con la luz de la Patagonia entrando por el ventanal.
+                </p>
+
+                <!-- Especificaciones editoriales -->
+                <ul class="grid grid-cols-2 gap-y-2.5 gap-x-4 pt-5 mb-7 border-t border-pino/12 text-sm text-carbon/85">
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="eye" class="w-4 h-4 text-lago shrink-0"></i>
+                    <span>Vista al Nahuel Huapi</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="sun" class="w-4 h-4 text-lago shrink-0"></i>
+                    <span>Súper luminoso</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="bed-double" class="w-4 h-4 text-lago shrink-0"></i>
+                    <span>Ropa blanca incluida</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="wifi" class="w-4 h-4 text-lago shrink-0"></i>
+                    <span>Wi-Fi</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="pt-5 border-t border-pino/10 flex items-center justify-between gap-4">
+                <span class="text-xs uppercase tracking-[0.14em] text-pino/60 font-semibold">El favorito en reseñas</span>
+                <button
+                  type="button"
+                  onclick="abrirDemoWhatsApp()"
+                  class="inline-flex items-center gap-2 bg-terracota hover:bg-terracota-hover text-crema text-sm font-semibold px-5 py-2.5 rounded-full transition-colors duration-200 shrink-0"
+                >
+                  Consultar
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- GALERÍA EN MOSAICO -->
+        <div id="galeria" class="pt-4 scroll-mt-24">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 reveal">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.18em] text-pino/60 block mb-2">
+                Postales reales del complejo
+              </span>
+              <h3 class="font-editorial text-2xl sm:text-3xl font-medium text-pino">
+                Exteriores, interiores, jardín y las cuatro estaciones
+              </h3>
+            </div>
+            <p class="text-sm text-carbon/70 flex items-center gap-1.5">
+              <i data-lucide="zoom-in" class="w-4 h-4 text-terracota"></i>
+              Tocá cualquier foto para verla en grande
+            </p>
+          </div>
+
+          <!-- Grilla uniforme y bien espaciada (3x2 en desktop, 2x3 en tablet, 1 col en mobile) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Foto 1: Vista panorámica al lago y parrilla -->
+            <button
+              type="button"
+              onclick="openLightbox(1)"
+              class="reveal group block w-full text-left rounded-2xl overflow-hidden bg-crema-claro border border-pino/15 shadow-card hover:shadow-editorial transition-all duration-300"
+            >
+              <div class="aspect-[4/3] w-full overflow-hidden bg-pino/10">
+                <img
+                  src="Captura%20de%20pantalla_20261212_095447.png"
+                  alt="Vista panorámica abierta al Lago Nahuel Huapi y sector de parrilla desde la baranda de madera"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <div class="px-4 py-3.5 border-t border-pino/10 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <span class="block text-[11px] uppercase tracking-[0.14em] text-lago font-bold">Panorámica</span>
+                  <span class="block font-editorial text-base font-medium text-pino truncate">Lago Nahuel Huapi y parrilla</span>
+                </div>
+                <i data-lucide="expand" class="w-4 h-4 text-pino/45 group-hover:text-terracota transition-colors shrink-0"></i>
+              </div>
+            </button>
+
+            <!-- Foto 2: Comedor luminoso con vista al lago -->
+            <button
+              type="button"
+              onclick="openLightbox(2)"
+              class="reveal group block w-full text-left rounded-2xl overflow-hidden bg-crema-claro border border-pino/15 shadow-card hover:shadow-editorial transition-all duration-300"
+            >
+              <div class="aspect-[4/3] w-full overflow-hidden bg-pino/10">
+                <img
+                  src="Captura%20de%20pantalla_20261212_095602.png"
+                  alt="Comedor de madera con gran ventanal mirando al Lago Nahuel Huapi"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <div class="px-4 py-3.5 border-t border-pino/10 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <span class="block text-[11px] uppercase tracking-[0.14em] text-terracota font-bold">Interiores</span>
+                  <span class="block font-editorial text-base font-medium text-pino truncate">Comedor cálido con vista al lago</span>
+                </div>
+                <i data-lucide="expand" class="w-4 h-4 text-pino/45 group-hover:text-terracota transition-colors shrink-0"></i>
+              </div>
+            </button>
+
+            <!-- Foto 3: Terraza y Teleférico Cerro Otto -->
+            <button
+              type="button"
+              onclick="openLightbox(3)"
+              class="reveal group block w-full text-left rounded-2xl overflow-hidden bg-crema-claro border border-pino/15 shadow-card hover:shadow-editorial transition-all duration-300"
+            >
+              <div class="aspect-[4/3] w-full overflow-hidden bg-pino/10">
+                <img
+                  src="Captura%20de%20pantalla_20261212_095552.png"
+                  alt="Terraza soleada con el Teleférico Cerro Otto pasando por el cielo azul"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <div class="px-4 py-3.5 border-t border-pino/10 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <span class="block text-[11px] uppercase tracking-[0.14em] text-lago font-bold">Entorno único</span>
+                  <span class="block font-editorial text-base font-medium text-pino truncate">Terraza y Teleférico Cerro Otto</span>
+                </div>
+                <i data-lucide="expand" class="w-4 h-4 text-pino/45 group-hover:text-terracota transition-colors shrink-0"></i>
+              </div>
+            </button>
+
+            <!-- Foto 4: Jardín con amapolas y mesa de parque -->
+            <button
+              type="button"
+              onclick="openLightbox(4)"
+              class="reveal group block w-full text-left rounded-2xl overflow-hidden bg-crema-claro border border-pino/15 shadow-card hover:shadow-editorial transition-all duration-300"
+            >
+              <div class="aspect-[4/3] w-full overflow-hidden bg-pino/10">
+                <img
+                  src="Captura%20de%20pantalla_20261212_095501.png"
+                  alt="Jardín florecido con amapolas, mesa de madera y fachada en piedra y troncos"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <div class="px-4 py-3.5 border-t border-pino/10 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <span class="block text-[11px] uppercase tracking-[0.14em] text-terracota font-bold">Parque</span>
+                  <span class="block font-editorial text-base font-medium text-pino truncate">Jardín con flores y mesa exterior</span>
+                </div>
+                <i data-lucide="expand" class="w-4 h-4 text-pino/45 group-hover:text-terracota transition-colors shrink-0"></i>
+              </div>
+            </button>
+
+            <!-- Foto 5: Fachada nocturna iluminada -->
+            <button
+              type="button"
+              onclick="openLightbox(5)"
+              class="reveal group block w-full text-left rounded-2xl overflow-hidden bg-crema-claro border border-pino/15 shadow-card hover:shadow-editorial transition-all duration-300"
+            >
+              <div class="aspect-[4/3] w-full overflow-hidden bg-pino/10">
+                <img
+                  src="Captura%20de%20pantalla_20261212_095427.png"
+                  alt="Fachada de piedra y balcones de madera iluminados cálidamente de noche"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <div class="px-4 py-3.5 border-t border-pino/10 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <span class="block text-[11px] uppercase tracking-[0.14em] text-lago font-bold">Al anochecer</span>
+                  <span class="block font-editorial text-base font-medium text-pino truncate">Calidez nocturna en el complejo</span>
+                </div>
+                <i data-lucide="expand" class="w-4 h-4 text-pino/45 group-hover:text-terracota transition-colors shrink-0"></i>
+              </div>
+            </button>
+
+            <!-- Foto 6: Nieve en invierno -->
+            <button
+              type="button"
+              onclick="openLightbox(6)"
+              class="reveal group block w-full text-left rounded-2xl overflow-hidden bg-crema-claro border border-pino/15 shadow-card hover:shadow-editorial transition-all duration-300"
+            >
+              <div class="aspect-[4/3] w-full overflow-hidden bg-pino/10">
+                <img
+                  src="Captura%20de%20pantalla_20261212_095534.png"
+                  alt="Nevada invernal sobre el techo de madera de los bungalows y los cipreses"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+              <div class="px-4 py-3.5 border-t border-pino/10 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <span class="block text-[11px] uppercase tracking-[0.14em] text-terracota font-bold">Todo el año</span>
+                  <span class="block font-editorial text-base font-medium text-pino truncate">Magia patagónica bajo la nieve</span>
+                </div>
+                <i data-lucide="expand" class="w-4 h-4 text-pino/45 group-hover:text-terracota transition-colors shrink-0"></i>
+              </div>
+            </button>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RESEÑAS DE HUÉSPEDES (BANDA FULL-WIDTH EN VERDE PINO #283E33) -->
+    <section id="resenas" class="bg-pino topo-pattern text-crema py-16 sm:py-20 lg:py-24 my-8 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Encabezado de Reseñas -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-dorado mb-3">
+              <span class="w-6 h-[1.5px] bg-dorado"></span>
+              Opiniones verificadas
+            </span>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.75rem] font-medium text-crema leading-tight">
+              Lo que destacan quienes ya se hospedaron
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-4 lg:border-l lg:border-crema/20 lg:pl-7 self-start lg:self-auto">
+            <span class="font-editorial text-4xl sm:text-5xl font-medium text-dorado leading-none">4.4</span>
+            <div>
+              <div class="flex items-center gap-0.5 text-dorado text-sm leading-none mb-1" aria-hidden="true">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span class="opacity-45">★</span>
+              </div>
+              <p class="text-xs sm:text-sm text-crema/80">Basado en 116 opiniones en Google</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Tarjetas en fondo crema (#F5EFE1) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Reseña 1: Lucia Bentancor -->
+          <article class="reveal bg-crema text-carbon rounded-3xl p-7 sm:p-8 border border-crema/20 shadow-editorial flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="flex items-center gap-1 text-dorado text-lg" aria-label="5 de 5 estrellas">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <span class="text-xs font-mono tracking-wider text-pino/45">5.0</span>
+              </div>
+
+              <blockquote class="text-carbon/90 text-base leading-relaxed mb-7">
+                “Hermoso lugar para hospedarse en Bariloche. La vista es realmente espectacular. Sabrina siempre atenta. Volveríamos 1000 veces.”
+              </blockquote>
+            </div>
+
+            <footer class="pt-5 border-t border-pino/12 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-pino text-crema font-editorial font-semibold flex items-center justify-center text-sm">
+                  LB
+                </div>
+                <div>
+                  <p class="font-semibold text-pino text-sm">Lucia Bentancor</p>
+                  <p class="text-xs text-carbon/60">Reseña en Google</p>
+                </div>
+              </div>
+              <i data-lucide="quote" class="w-5 h-5 text-terracota/40"></i>
+            </footer>
+          </article>
+
+          <!-- Reseña 2: Ariel Zysman -->
+          <article class="reveal bg-crema text-carbon rounded-3xl p-7 sm:p-8 border border-crema/20 shadow-editorial flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="flex items-center gap-1 text-dorado text-lg" aria-label="5 de 5 estrellas">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <span class="text-xs font-mono tracking-wider text-pino/45">5.0</span>
+              </div>
+
+              <blockquote class="text-carbon/90 text-base leading-relaxed mb-7">
+                “Excelente atención de la dueña. El Depto superior es muy lindo, cómodo y completo. Cuando llegamos estaba todo impecable, limpio y en excelente estado. La vista al lago es hermosa.”
+              </blockquote>
+            </div>
+
+            <footer class="pt-5 border-t border-pino/12 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-lago text-crema font-editorial font-semibold flex items-center justify-center text-sm">
+                  AZ
+                </div>
+                <div>
+                  <p class="font-semibold text-pino text-sm">Ariel Zysman</p>
+                  <p class="text-xs text-carbon/60">Reseña en Google</p>
+                </div>
+              </div>
+              <i data-lucide="quote" class="w-5 h-5 text-terracota/40"></i>
+            </footer>
+          </article>
+
+          <!-- Reseña 3: Natalia Riga -->
+          <article class="reveal bg-crema text-carbon rounded-3xl p-7 sm:p-8 border border-crema/20 shadow-editorial flex flex-col justify-between hover:-translate-y-1 transition-transform duration-300">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="flex items-center gap-1 text-dorado text-lg" aria-label="5 de 5 estrellas">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <span class="text-xs font-mono tracking-wider text-pino/45">5.0</span>
+              </div>
+
+              <blockquote class="text-carbon/90 text-base leading-relaxed mb-7">
+                “Excelente ubicación, muy cómodas con todo lo necesario para empezar la estadía. Fuimos con niños y es un lugar ideal para ellos... impecable, precio, limpieza y ubicación.”
+              </blockquote>
+            </div>
+
+            <footer class="pt-5 border-t border-pino/12 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-terracota text-crema font-editorial font-semibold flex items-center justify-center text-sm">
+                  NR
+                </div>
+                <div>
+                  <p class="font-semibold text-pino text-sm">Natalia Riga</p>
+                  <p class="text-xs text-carbon/60">Reseña en Google</p>
+                </div>
+              </div>
+              <i data-lucide="quote" class="w-5 h-5 text-terracota/40"></i>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. UBICACIÓN ESTRATÉGICA (ZONA KILÓMETROS) -->
+    <section id="ubicacion" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 scroll-mt-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+        <!-- Columna izquierda: Puntos estratégicos -->
+        <div class="lg:col-span-5 reveal">
+          <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-lago mb-3">
+            <span class="w-6 h-[1.5px] bg-lago"></span>
+            Ubicación estratégica
+          </span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-pino leading-tight mb-4">
+            En los Kilómetros de Bariloche, cerca de todo y lejos del ruido.
+          </h2>
+          <p class="text-carbon/80 text-base leading-relaxed mb-8">
+            Ubicados en una zona residencial tranquila al pie del Cerro Otto, con conexión ágil tanto hacia el centro como hacia los principales paseos de montaña y playas del lago.
+          </p>
+
+          <div class="space-y-3.5">
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-crema-claro border border-pino/15">
+              <div class="w-10 h-10 rounded-xl bg-terracota/15 text-terracota flex items-center justify-center shrink-0">
+                <i data-lucide="cable-car" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-editorial font-medium text-pino text-base">Teleférico Cerro Otto</h3>
+                <p class="text-sm text-carbon/75">A pasos del complejo: incluso ves pasar las góndolas desde el parque y la terraza.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-crema-claro border border-pino/15">
+              <div class="w-10 h-10 rounded-xl bg-lago/15 text-lago flex items-center justify-center shrink-0">
+                <i data-lucide="waves" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-editorial font-medium text-pino text-base">Playas del Lago Nahuel Huapi</h3>
+                <p class="text-sm text-carbon/75">Bajada rápida hacia Av. Bustillo y las costas tranquilas de Playa Bonita y Melipal.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-crema-claro border border-pino/15">
+              <div class="w-10 h-10 rounded-xl bg-pino/10 text-pino flex items-center justify-center shrink-0">
+                <i data-lucide="compass" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-editorial font-medium text-pino text-base">Centro, Circuito Chico y Cerro Catedral</h3>
+                <p class="text-sm text-carbon/75">Salida directa por Av. de los Pioneros o Av. Bustillo hacia el centro cívico y las pistas de esquí.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha: Mapa embebido estilizado -->
+        <div class="lg:col-span-7 reveal">
+          <div class="bg-crema-claro p-3 sm:p-4 rounded-3xl border border-pino/15 shadow-editorial">
+            <div class="relative rounded-2xl overflow-hidden aspect-[4/3] sm:aspect-[16/11] bg-pino/10">
+              <iframe
+                title="Mapa de ubicación de Faldeos el Otto en San Carlos de Bariloche"
+                src="https://maps.google.com/maps?q=Faldeos+el+Otto,+San+Carlos+de+Bariloche,+Rio+Negro&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <!-- Pie de tarjeta del mapa -->
+            <div class="mt-3.5 px-2 py-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex items-center gap-2.5 text-sm text-pino font-medium">
+                <span class="w-2.5 h-2.5 rounded-full bg-lago shrink-0"></span>
+                <span>Zona de los Kilómetros · San Carlos de Bariloche, Río Negro</span>
+              </div>
+              <button
+                type="button"
+                onclick="abrirDemoWhatsApp()"
+                class="inline-flex items-center gap-1.5 text-sm font-semibold text-terracota hover:text-terracota-hover transition-colors self-start sm:self-auto"
+              >
+                <i data-lucide="navigation" class="w-4 h-4"></i>
+                Pedir indicaciones por WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. CTA FINAL (BANNER EN TERRACOTA #D1744F) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 sm:pb-20">
+      <div class="reveal bg-terracota topo-pattern text-crema rounded-3xl p-8 sm:p-12 lg:p-16 relative overflow-hidden shadow-editorial border border-terracota-hover/30">
+        <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-crema/85 mb-4">
+              Trato directo · Sin intermediarios
+            </p>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.6rem] font-medium leading-tight text-crema">
+              ¿Planeando tu viaje a Bariloche? Consultá disponibilidad directo con Sabrina, sin comisiones.
+            </h2>
+          </div>
+
+          <div class="shrink-0">
+            <button
+              type="button"
+              onclick="abrirDemoWhatsApp()"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-pino hover:bg-pino-oscuro text-crema font-semibold text-base sm:text-lg px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0"
+            >
+              <i data-lucide="message-circle" class="w-5 h-5 text-dorado"></i>
+              Escribir por WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER MINIMALISTA EN VERDE PINO PROFUNDO (#283E33) -->
+  <footer class="bg-pino text-crema border-t border-crema/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-crema/15">
+
+        <!-- Marca -->
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 rounded-full overflow-hidden ring-2 ring-crema/25 bg-pino-oscuro shrink-0">
+            <img
+              src="883558647_18078310814573873_3960850232385248703_n.jpg"
+              onerror="this.onerror=null; this.src='logo.jpg';"
+              alt="Logo Faldeos el Otto"
+              class="w-full h-full object-cover scale-[1.08]"
+            />
+          </div>
+          <div>
+            <p class="font-editorial text-xl font-medium text-crema">Faldeos el Otto</p>
+            <p class="text-sm text-crema/70">San Carlos de Bariloche · Zona de los Kilómetros</p>
+          </div>
+        </div>
+
+        <!-- Enlaces rápidos -->
+        <nav aria-label="Navegación del pie" class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-crema/80">
+          <a href="#alojamientos" class="hover:text-dorado transition-colors">Alojamientos</a>
+          <a href="#el-lugar" class="hover:text-dorado transition-colors">El Lugar</a>
+          <a href="#galeria" class="hover:text-dorado transition-colors">Fotos</a>
+          <a href="#resenas" class="hover:text-dorado transition-colors">Reseñas</a>
+          <a href="#ubicacion" class="hover:text-dorado transition-colors">Ubicación</a>
+          <button type="button" onclick="abrirDemoWhatsApp()" class="text-dorado hover:text-crema font-semibold transition-colors">
+            Consultar por WhatsApp
+          </button>
+        </nav>
+      </div>
+
+      <!-- Créditos discretos -->
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-crema/60">
+        <p>© 2026 Faldeos el Otto · Patagonia Argentina.</p>
+        <p class="text-crema/70">
+          Prototipo de sitio web desarrollado por
+          <a
+            href="https://github.com/Nehuen627"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-crema underline decoration-dorado/75 underline-offset-4 hover:text-dorado transition-colors font-medium"
+          >Nehuen</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX PARA LA GALERÍA DE FOTOS -->
+  <div
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Visor de fotografías"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-carbon/92 backdrop-blur-md p-4 sm:p-8"
+  >
+    <button
+      type="button"
+      onclick="closeLightbox()"
+      aria-label="Cerrar visor"
+      class="absolute top-4 right-4 sm:top-6 sm:right-6 w-11 h-11 rounded-full bg-crema/15 hover:bg-crema/25 text-crema flex items-center justify-center transition-colors"
+    >
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+
+    <button
+      type="button"
+      onclick="changeLightbox(-1)"
+      aria-label="Foto anterior"
+      class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-crema/15 hover:bg-crema/25 text-crema flex items-center justify-center transition-colors"
+    >
+      <i data-lucide="chevron-left" class="w-5 h-5"></i>
+    </button>
+
+    <div class="max-w-5xl w-full flex flex-col items-center">
+      <img
+        id="lightbox-img"
+        src=""
+        alt=""
+        class="max-h-[78vh] w-auto max-w-full rounded-2xl object-contain shadow-2xl border border-crema/15"
+      />
+      <div class="mt-4 text-center">
+        <p id="lightbox-caption" class="font-editorial text-crema text-lg sm:text-xl"></p>
+        <p id="lightbox-counter" class="text-xs text-crema/60 mt-1"></p>
+      </div>
+    </div>
+
+    <button
+      type="button"
+      onclick="changeLightbox(1)"
+      aria-label="Foto siguiente"
+      class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-crema/15 hover:bg-crema/25 text-crema flex items-center justify-center transition-colors"
+    >
+      <i data-lucide="chevron-right" class="w-5 h-5"></i>
+    </button>
+  </div>
+
+  <!-- Scripts de interactividad -->
+  <script>
+    // Inicializar Lucide Icons
+    lucide.createIcons();
+
+    // Acción global para todos los botones de reserva / consulta / WhatsApp
+    function abrirDemoWhatsApp() {
+      alert("Esta es una versión de demostración creada por Nehuen para Faldeos el Otto. En la versión final este botón llevará directo a tu WhatsApp.");
+    }
+
+    // Menú móvil
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    function toggleMobileMenu(forceClose = false) {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      const shouldOpen = forceClose ? false : isHidden;
+
+      mobileMenu.classList.toggle('hidden', !shouldOpen);
+      menuIconOpen.classList.toggle('hidden', shouldOpen);
+      menuIconClose.classList.toggle('hidden', !shouldOpen);
+      mobileMenuBtn.setAttribute('aria-expanded', String(shouldOpen));
+    }
+
+    mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => toggleMobileMenu(true));
+    });
+
+    // Sombra sutil en el header al hacer scroll
+    const siteHeader = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        siteHeader.classList.add('shadow-sm');
+      } else {
+        siteHeader.classList.remove('shadow-sm');
+      }
+    }, { passive: true });
+
+    // Galería Lightbox
+    const galleryPhotos = [
+      {
+        src: 'Captura%20de%20pantalla_20261212_095556.png',
+        caption: 'Terraza soleada con vista panorámica al Nahuel Huapi y la cordillera'
+      },
+      {
+        src: 'Captura%20de%20pantalla_20261212_095447.png',
+        caption: 'Vista abierta al Lago Nahuel Huapi y sector de parrilla en el parque'
+      },
+      {
+        src: 'Captura%20de%20pantalla_20261212_095602.png',
+        caption: 'Comedor luminoso en madera con ventanal hacia el lago'
+      },
+      {
+        src: 'Captura%20de%20pantalla_20261212_095552.png',
+        caption: 'Terraza con vista al Teleférico Cerro Otto en los Kilómetros'
+      },
+      {
+        src: 'Captura%20de%20pantalla_20261212_095501.png',
+        caption: 'Jardín florecido con mesa exterior y fachada en piedra y madera'
+      },
+      {
+        src: 'Captura%20de%20pantalla_20261212_095427.png',
+        caption: 'Iluminación cálida nocturna en los balcones del complejo'
+      },
+      {
+        src: 'Captura%20de%20pantalla_20261212_095534.png',
+        caption: 'Postales de invierno: nieve sobre los cipreses y el techo de madera'
+      }
+    ];
+
+    let currentPhotoIndex = 0;
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxCounter = document.getElementById('lightbox-counter');
+
+    function renderLightbox() {
+      const item = galleryPhotos[currentPhotoIndex];
+      lightboxImg.src = item.src;
+      lightboxImg.alt = item.caption;
+      lightboxCaption.textContent = item.caption;
+      lightboxCounter.textContent = `${currentPhotoIndex + 1} / ${galleryPhotos.length}`;
+    }
+
+    function openLightbox(index) {
+      currentPhotoIndex = index;
+      renderLightbox();
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function changeLightbox(step) {
+      currentPhotoIndex = (currentPhotoIndex + step + galleryPhotos.length) % galleryPhotos.length;
+      renderLightbox();
+    }
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') changeLightbox(1);
+      if (e.key === 'ArrowLeft') changeLightbox(-1);
+    });
+
+    // Animación suave de entrada al hacer scroll
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+      );
+      revealEls.forEach((el) => observer.observe(el));
+    } else {
+      revealEls.forEach((el) => el.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
